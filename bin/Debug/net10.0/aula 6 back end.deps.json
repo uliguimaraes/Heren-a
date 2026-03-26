@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "aula 6 back end/1.0.0": {
+        "runtime": {
+          "aula 6 back end.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "aula 6 back end/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
